@@ -1,0 +1,6 @@
+{
+  "name": "مكسب - منصة المهام اليومية والأرباح",
+  "description": "منصة عربية متجاوبة لإنجاز المهام اليومية، إدارة الباقات، متابعة الإحالات وطلبات السحب عبر فودافون كاش وإنستاباي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
